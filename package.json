@@ -1,0 +1,12 @@
+{
+  "name": "financial-calculator",
+  "version": "1.0.0",
+  "description": "A calculator with a live currency converter for fiat and crypto.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
