@@ -1,2 +1,3 @@
-# github-practice
-Practice repo for learning the GitHub pull request flow
+# GitHub practice
+
+A repo for practising the pull request flow: branches, reviews and merges.
