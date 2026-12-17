@@ -1,7 +1,7 @@
 {
-  "name": "calculator",
+  "name": "financial-calculator",
   "version": "1.0.0",
-  "description": "A clean, fast calculator for the web with history, keyboard support and light/dark themes.",
+  "description": "A calculator with a live currency converter for fiat and crypto.",
   "type": "module",
   "private": true,
   "scripts": {
